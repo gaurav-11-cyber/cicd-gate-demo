@@ -12,4 +12,4 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: gaurav-11-cyber/CI-CD-Security-Gate@v0.3.0
+      - uses: gaurav-11-cyber/CI-CD-Security-Gate@v0.3.1
